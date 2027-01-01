@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title description">
+  <title id="title">Agentic Research Scout report interface mockup</title>
+  <desc id="description">A mock research brief showing the user's question, the bounded agent workflow, an evidence-based synthesis, and linked source records.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#f5f7fb"/>
+      <stop offset="1" stop-color="#edf0f7"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="12" flood-color="#17234b" flood-opacity=".08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="26" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="70" rx="26" fill="#fff"/>
+  <path d="M0 70h1200" stroke="#e4e8f0"/>
+  <rect x="42" y="20" width="32" height="32" rx="10" fill="#4a55b8"/>
+  <path d="M57 27l2.4 6.2 6.6.4-5.1 4.1 1.8 6.3-5.7-3.5-5.7 3.5 1.8-6.3-5.1-4.1 6.6-.4z" fill="#fff"/>
+  <text x="86" y="43" fill="#202741" font-family="Arial,sans-serif" font-size="20" font-weight="700">Research Scout</text>
+  <rect x="1004" y="22" width="142" height="27" rx="13" fill="#edf7f1"/>
+  <circle cx="1021" cy="35" r="4" fill="#31805d"/>
+  <text x="1032" y="39" fill="#367454" font-family="Arial,sans-serif" font-size="11" font-weight="700">LOCAL MODEL</text>
+  <text x="52" y="122" fill="#5963bc" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">EVIDENCE-FIRST AI RESEARCH</text>
+  <text x="52" y="158" fill="#202741" font-family="Arial,sans-serif" font-size="28" font-weight="700">A research brief you can verify.</text>
+  <g filter="url(#shadow)">
+    <rect x="52" y="185" width="1096" height="88" rx="13" fill="#fff" stroke="#e4e8f0"/>
+    <rect x="52" y="296" width="1096" height="74" rx="13" fill="#fff" stroke="#e4e8f0"/>
+    <rect x="52" y="393" width="695" height="314" rx="13" fill="#fff" stroke="#e4e8f0"/>
+    <rect x="770" y="393" width="378" height="314" rx="13" fill="#fff" stroke="#e4e8f0"/>
+  </g>
+  <text x="76" y="214" fill="#69728b" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">RESEARCH QUESTION</text>
+  <text x="76" y="244" fill="#29324b" font-family="Arial,sans-serif" font-size="16" font-weight="600">How are cities using computer vision to detect potholes, and what are the main limitations?</text>
+  <rect x="76" y="255" width="138" height="25" rx="6" fill="#f1f2fc"/>
+  <text x="89" y="272" fill="#5862b6" font-family="Arial,sans-serif" font-size="10" font-weight="700">8 PAPERS REVIEWED</text>
+  <text x="230" y="272" fill="#788198" font-family="Arial,sans-serif" font-size="10">OpenAlex search · Ollama local synthesis</text>
+  <text x="76" y="322" fill="#69728b" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">BOUNDED AGENT WORKFLOW</text>
+  <g font-family="Arial,sans-serif" font-size="11" font-weight="700">
+    <rect x="76" y="334" width="138" height="25" rx="12" fill="#edf0ff"/><text x="96" y="351" fill="#505ab1">1 · PLAN</text>
+    <path d="M221 346h28" stroke="#b3bad0" stroke-width="2"/><path d="m244 342 5 4-5 4" fill="none" stroke="#b3bad0" stroke-width="2"/>
+    <rect x="258" y="334" width="158" height="25" rx="12" fill="#edf0ff"/><text x="278" y="351" fill="#505ab1">2 · SEARCH</text>
+    <path d="M423 346h28" stroke="#b3bad0" stroke-width="2"/><path d="m446 342 5 4-5 4" fill="none" stroke="#b3bad0" stroke-width="2"/>
+    <rect x="460" y="334" width="158" height="25" rx="12" fill="#edf0ff"/><text x="480" y="351" fill="#505ab1">3 · REFLECT</text>
+    <path d="M625 346h28" stroke="#b3bad0" stroke-width="2"/><path d="m648 342 5 4-5 4" fill="none" stroke="#b3bad0" stroke-width="2"/>
+    <rect x="662" y="334" width="151" height="25" rx="12" fill="#edf7f1"/><text x="682" y="351" fill="#367454">4 · SYNTHESIZE</text>
+  </g>
+  <text x="78" y="428" fill="#5862b6" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">SYNTHESIS</text>
+  <text x="78" y="458" fill="#29324b" font-family="Arial,sans-serif" font-size="15" font-weight="700">What the research suggests</text>
+  <text x="78" y="489" fill="#4c566d" font-family="Arial,sans-serif" font-size="12">Computer-vision approaches commonly analyze road images to localize</text>
+  <text x="78" y="509" fill="#4c566d" font-family="Arial,sans-serif" font-size="12">surface damage, with reported performance depending on image quality,</text>
+  <text x="78" y="529" fill="#4c566d" font-family="Arial,sans-serif" font-size="12">lighting, and the diversity of training data. [S1] [S2]</text>
+  <rect x="78" y="549" width="638" height="1" fill="#edf0f4"/>
+  <text x="78" y="577" fill="#29324b" font-family="Arial,sans-serif" font-size="13" font-weight="700">Important limitations</text>
+  <text x="78" y="603" fill="#4c566d" font-family="Arial,sans-serif" font-size="12">Performance may shift across road types and weather; abstracts alone</text>
+  <text x="78" y="623" fill="#4c566d" font-family="Arial,sans-serif" font-size="12">do not establish real-world deployment quality. Validate each cited result</text>
+  <text x="78" y="643" fill="#4c566d" font-family="Arial,sans-serif" font-size="12">against the original paper before using it. [S2] [S3]</text>
+  <rect x="78" y="664" width="133" height="24" rx="6" fill="#fff5e9"/>
+  <text x="91" y="680" fill="#9b6b32" font-family="Arial,sans-serif" font-size="10" font-weight="700">VERIFY CLAIMS</text>
+  <text x="796" y="428" fill="#5862b6" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">SOURCE RECORDS</text>
+  <text x="796" y="458" fill="#29324b" font-family="Arial,sans-serif" font-size="15" font-weight="700">Trace every citation</text>
+  <rect x="796" y="476" width="326" height="69" rx="9" fill="#fafbfe" stroke="#e7eaf1"/>
+  <text x="812" y="498" fill="#5862b6" font-family="Arial,sans-serif" font-size="10" font-weight="700">[S1]  2023</text>
+  <text x="812" y="518" fill="#384158" font-family="Arial,sans-serif" font-size="11" font-weight="600">Deep learning for road damage</text>
+  <text x="812" y="535" fill="#6f7990" font-family="Arial,sans-serif" font-size="10">OpenAlex record ↗</text>
+  <rect x="796" y="556" width="326" height="69" rx="9" fill="#fafbfe" stroke="#e7eaf1"/>
+  <text x="812" y="578" fill="#5862b6" font-family="Arial,sans-serif" font-size="10" font-weight="700">[S2]  2021</text>
+  <text x="812" y="598" fill="#384158" font-family="Arial,sans-serif" font-size="11" font-weight="600">Urban pavement image analysis</text>
+  <text x="812" y="615" fill="#6f7990" font-family="Arial,sans-serif" font-size="10">OpenAlex record ↗</text>
+  <rect x="796" y="636" width="326" height="50" rx="9" fill="#fafbfe" stroke="#e7eaf1"/>
+  <text x="812" y="657" fill="#5862b6" font-family="Arial,sans-serif" font-size="10" font-weight="700">[S3]  2020</text>
+  <text x="812" y="676" fill="#384158" font-family="Arial,sans-serif" font-size="11" font-weight="600">Evaluating road-scene datasets  ↗</text>
+  <text x="52" y="738" fill="#7c8598" font-family="Arial,sans-serif" font-size="11">Illustrative report mockup · The project currently outputs a cited Markdown brief in the terminal.</text>
+</svg>
