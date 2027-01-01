@@ -1,5 +1,59 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    "id": "clause-shift",
+    "title": "Clause Shift",
+    "categories": [
+      "nlp",
+      "software"
+    ],
+    "tags": [
+      "NLP",
+      "Contract review",
+      "Global assignment"
+    ],
+    "summary": "Compare revised scopes of work even when clauses change order.",
+    "problem": "Freelancers need to spot payment and permission changes buried in rearranged drafts.",
+    "approach": "Combine TF-IDF similarity with one-to-one assignment, flag ambiguous matches and export word-level evidence locally.",
+    "results": [
+      {
+        "label": "Synthetic draft pairs",
+        "value": "6"
+      },
+      {
+        "label": "Correct links",
+        "value": "17 of 18"
+      },
+      {
+        "label": "Pair F1",
+        "value": "0.971"
+      },
+      {
+        "label": "Greedy F1",
+        "value": "0.857"
+      }
+    ],
+    "limitations": "English heuristics and one clause per line. Synthetic pairing checks only. Verify every edit against the original drafts.",
+    "credit": "AI-assisted implementation with OpenAI Codex.",
+    "links": [
+      {
+        "label": "Live NLP demo",
+        "url": "https://haseeb0033.github.io/ai-engineering-portfolio/clause-shift/"
+      },
+      {
+        "label": "Source and evaluation",
+        "url": "https://github.com/haseeb0033/clause-shift"
+      }
+    ],
+    "visuals": [
+      {
+        "src": "assets/projects/clause-shift.png",
+        "alt": "Review queue showing changed PKR fees and permissions",
+        "caption": "Actual Clause Shift screenshot with synthetic drafts.",
+        "type": "Screenshot"
+      }
+    ]
+  },
+  {
     "id": "living-world",
     "title": "Living World 2.0",
     "categories": [
