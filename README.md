@@ -1,13 +1,13 @@
 # Abdul Haseeb Ahmed — AI Engineering Portfolio
 
-A responsive, client-side professional portfolio of selected advanced AI engineering case studies, with public project links, documented evidence and verified credentials. Built with HTML, CSS and JavaScript, without a backend or build step.
+[View the live portfolio](https://haseeb0033.github.io/ai-engineering-portfolio/) · 15 curated advanced case studies, nine credentials, 23 verified live project demos across curated and supporting work.
+
+Working demos are accurately scoped to browser-based algorithms, synthetic fixtures or safe bounded versions of original projects; some native or private backend functions remain local. Links are visible on project cards and in the additional live demo directory.
 
 ## Local preview
 
-Clone the repository and run `python -m http.server 8000` from the project root, then open `http://localhost:8000/`.
+Clone this repository and run `python -m http.server 8000` from the project root, then open `http://localhost:8000/`.
 
 ## Deployment
 
-Publish the `main` branch root through GitHub Pages. Evidence is scoped to demonstrations, synthetic fixtures, coursework or released products; no production performance or market validation is implied.
-
-The professional portrait and personal portfolio content are not licensed for reuse.
+GitHub Pages publishes the `main` branch root. The interface is HTML, CSS and JavaScript. The portrait and personal content are not licensed for reuse.

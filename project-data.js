@@ -32,9 +32,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "20 / 20 / 19 survivors"
       }
     ],
-    "limitations": "Controlled, small seeded simulation; not a real-world population forecast, LLM benchmark or validated policy recommendation. Baseline final population was 8, 8 and 9; all three control runs collapsed by day 21.",
+    "limitations": "Controlled, small seeded simulation; not a real-world population forecast, LLM benchmark or validated policy recommendation. Baseline final population was 8, 8 and 9; all three control runs collapsed by day 21. Browser demo scope: Original pinned Python engine runs fresh seeded experiments in isolated browser WebAssembly; verified control and combined policies. The full 3D desktop interface remains local.",
     "credit": "Built with Astra/Codex; credits the original STMU Mohalla engine and team, not sole authorship.",
     "links": [
+      {
+        "label": "Live Autopilot experiment lab",
+        "url": "https://haseeb0033.github.io/living-world/autopilot/"
+      },
       {
         "label": "GitHub repository",
         "url": "https://github.com/haseeb0033/living-world"
@@ -153,9 +157,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "60"
       }
     ],
-    "limitations": "Generated fixtures only; no real on-call deployment or production accuracy claim. Missed links remain a review concern.",
+    "limitations": "Generated fixtures only; no real on-call deployment or production accuracy claim. Missed links remain a review concern. Browser demo scope: Browser implementation executes the original Python grouping logic on local inputs via Pyodide; first load requires CDN.",
     "credit": "AI-assisted prototype; documented synthetic evaluation, not sole manual implementation.",
     "links": [
+      {
+        "label": "Live NLP demo",
+        "url": "https://haseeb0033.github.io/pulse-fold/"
+      },
       {
         "label": "Source and evaluation",
         "url": "https://github.com/haseeb0033/pulse-fold"
@@ -203,9 +211,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "41"
       }
     ],
-    "limitations": "Synthetic 60 copies and 80 negatives; not real commerce accuracy. No automatic inventory merge.",
+    "limitations": "Synthetic 60 copies and 80 negatives; not real commerce accuracy. No automatic inventory merge. Browser demo scope: Original OpenCV computation on synthetic images verified. Local photo chooser remains independently untested.",
     "credit": "AI-assisted prototype; documented synthetic evaluation, not sole manual implementation.",
     "links": [
+      {
+        "label": "Live computer vision demo",
+        "url": "https://haseeb0033.github.io/catalog-lens/?v=2ba206e"
+      },
       {
         "label": "Source and evaluation",
         "url": "https://github.com/haseeb0033/catalog-lens"
@@ -253,9 +265,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "1"
       }
     ],
-    "limitations": "Synthetic fixture only. The missed pencil tick is a known failure; no automatic deletion or production scanner performance claim.",
+    "limitations": "Synthetic fixture only. The missed pencil tick is a known failure; no automatic deletion or production scanner performance claim. Browser demo scope: Original Python/OpenCV analysis on generated rasters in-browser; review decisions and export. PDF upload requires the local original Flask app.",
     "credit": "AI-assisted prototype; documented synthetic evaluation, not sole manual implementation.",
     "links": [
+      {
+        "label": "Live raster review demo",
+        "url": "https://haseeb0033.github.io/duplex-watch/"
+      },
       {
         "label": "Source and evaluation",
         "url": "https://github.com/haseeb0033/duplex-watch"
@@ -304,9 +320,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "35"
       }
     ],
-    "limitations": "Synthetic benchmark is not real-store precision. Review every match; unsupported scripts and unseen qualifiers can be lost and need conservative manual screening. No automatic inventory writes.",
+    "limitations": "Synthetic benchmark is not real-store precision. Review every match; unsupported scripts and unseen qualifiers can be lost and need conservative manual screening. No automatic inventory writes. Browser demo scope: Original Python matching in-browser via Pyodide, bounded to 100 rows; unsupported mixed-script and UHT examples defer for review.",
     "credit": "AI-assisted prototype; documented testing and evidence, not a claim of sole manual implementation.",
     "links": [
+      {
+        "label": "Live catalog matching demo",
+        "url": "https://haseeb0033.github.io/bazaar-link/"
+      },
       {
         "label": "GitHub repository",
         "url": "https://github.com/haseeb0033/bazaar-link"
@@ -350,9 +370,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "Local"
       }
     ],
-    "limitations": "Not a complete literature search or verified final research answer. The illustration is not a deployed dashboard.",
+    "limitations": "Not a complete literature search or verified final research answer. The illustration is not a deployed dashboard. Browser demo scope: Browser ranking, deduplication and evidence draft on local normalized metadata; no live OpenAlex retrieval, Ollama or generated synthesis.",
     "credit": "AI-assisted prototype; documented testing and evidence, not a claim of sole manual implementation.",
     "links": [
+      {
+        "label": "Live research ranking demo",
+        "url": "https://haseeb0033.github.io/agentic-research-scout/demo/"
+      },
       {
         "label": "GitHub repository",
         "url": "https://github.com/haseeb0033/agentic-research-scout"
@@ -403,9 +427,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "7"
       }
     ],
-    "limitations": "Validation target did not generalize; not factory deployment. Human review and abstention remain necessary.",
+    "limitations": "Validation target did not generalize; not factory deployment. Human review and abstention remain necessary. Browser demo scope: Retrained published MLP inference using actual 27-feature inputs; tested invalid row handling. Scores are uncalibrated and human review is required.",
     "credit": "AI-assisted prototype; documented testing and evidence, not a claim of sole manual implementation.",
     "links": [
+      {
+        "label": "Live ANN inference demo",
+        "url": "https://haseeb0033.github.io/daily-tools/#steel"
+      },
       {
         "label": "Source & results",
         "url": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-26-steel-review"
@@ -452,9 +480,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "0.019°"
       }
     ],
-    "limitations": "Controlled synthetic receipt geometry only; no real-camera or OCR accuracy claim.",
+    "limitations": "Controlled synthetic receipt geometry only; no real-camera or OCR accuracy claim. Browser demo scope: Original three-band projection estimator runs in browser Python; actual synthetic -9.8° correction with visible before/after verified.",
     "credit": "AI-assisted prototype; documented testing and evidence, not a claim of sole manual implementation.",
     "links": [
+      {
+        "label": "Live document deskew demo",
+        "url": "https://haseeb0033.github.io/daily-tools/#deskew"
+      },
       {
         "label": "Source & tests",
         "url": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-27-form-deskew"
@@ -502,9 +534,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "83.8%"
       }
     ],
-    "limitations": "Negative recall below 85% validation target. A review priority is not actual urgency or refund eligibility; local data needs separate evaluation.",
+    "limitations": "Negative recall below 85% validation target. A review priority is not actual urgency or refund eligibility; local data needs separate evaluation. Browser demo scope: Retrained word/character TF-IDF logistic regression executes locally in the browser; scores only route review priority and do not determine urgency.",
     "credit": "AI-assisted prototype; documented testing and evidence, not a claim of sole manual implementation.",
     "links": [
+      {
+        "label": "Live Roman Urdu NLP demo",
+        "url": "https://haseeb0033.github.io/daily-tools/#urdu"
+      },
       {
         "label": "Source & results",
         "url": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-27-review-triage"
@@ -601,9 +637,13 @@ window.PORTFOLIO_PROJECTS = [
         "value": "Markdown"
       }
     ],
-    "limitations": "Deterministic analysis of inputs, not automated proof of reproduction; synthetic demo.",
+    "limitations": "Deterministic analysis of inputs, not automated proof of reproduction; synthetic demo. Browser demo scope: Browser log grouping, line references and synthetic cart regression verified; no external ticket submission.",
     "credit": "AI-assisted prototype; documented testing and evidence, not a claim of sole manual implementation.",
     "links": [
+      {
+        "label": "Live evidence & regression demo",
+        "url": "https://haseeb0033.github.io/bug-to-ticket/dist/"
+      },
       {
         "label": "GitHub repository",
         "url": "https://github.com/haseeb0033/bug-to-ticket"
@@ -654,7 +694,7 @@ window.PORTFOLIO_PROJECTS = [
         "value": "14"
       }
     ],
-    "limitations": "Course evaluation only, not production benchmark. Final result used authorized DeepSeek reasoning and research tools.",
+    "limitations": "Course evaluation only, not production benchmark. Final result used authorized DeepSeek reasoning and research tools. The Hugging Face Space currently hosts source only, not a working Python demo backend.",
     "credit": "AI-assisted prototype; documented testing and evidence, not a claim of sole manual implementation.",
     "links": [
       {
@@ -699,7 +739,7 @@ window.PORTFOLIO_PROJECTS = [
         "value": "Academic team"
       }
     ],
-    "limitations": "Educational simulation; no production scheduling or performance guarantee.",
+    "limitations": "Educational simulation; no production scheduling or performance guarantee. Team repository; no public web demo verified.",
     "credit": "Team academic project; see repository for authorship.",
     "links": [
       {
@@ -750,6 +790,10 @@ window.PORTFOLIO_PROJECTS = [
       {
         "label": "Public product",
         "url": "https://haseeb515.gumroad.com/l/duegap-payday-forecast"
+      },
+      {
+        "label": "Free Agensi skill",
+        "url": "https://www.agensi.io/skills/duegap-payday-cash-flow-bill-timing-forecast"
       }
     ],
     "visuals": [
@@ -760,5 +804,73 @@ window.PORTFOLIO_PROJECTS = [
         "type": "Product preview"
       }
     ]
+  }
+];
+window.ADDITIONAL_LIVE_DEMOS = [
+  {
+    "title": "ParcelOps",
+    "scope": "Actual browser-based parcel workflow with synthetic data; attention filter verified 5/9 rows.",
+    "live": "https://haseeb0033.github.io/parcelops/",
+    "source": "https://github.com/haseeb0033/parcelops"
+  },
+  {
+    "title": "CivicFix Neighborhood",
+    "scope": "Local-first browser issue reporting; created, resolved and deleted a fictional report.",
+    "live": "https://haseeb0033.github.io/civicfix-neighborhood/",
+    "source": "https://github.com/haseeb0033/civicfix-neighborhood"
+  },
+  {
+    "title": "HSB AI Professor — offline review",
+    "scope": "Browser port of Android Review.kt grading, retry and study review; no native app or Gemini.",
+    "live": "https://haseeb0033.github.io/HSB-AI-PROFESSOR-/demo/",
+    "source": "https://github.com/haseeb0033/HSB-AI-PROFESSOR-"
+  },
+  {
+    "title": "Car Membership System",
+    "scope": "Browser-only fictional membership demo; pricing, duration, duplicate guard and search. No database, payments or real records.",
+    "live": "https://haseeb0033.github.io/CAR-MEMBERSHIP-SYSTEM/",
+    "source": "https://github.com/haseeb0033/CAR-MEMBERSHIP-SYSTEM"
+  },
+  {
+    "title": "Smart Phone Assistant",
+    "scope": "Original React app; local command parsing and reminder editing. Gemini disabled; contact actions preview-only.",
+    "live": "https://haseeb0033.github.io/smart-phone-assistant/",
+    "source": "https://github.com/haseeb0033/smart-phone-assistant"
+  },
+  {
+    "title": "CSV Audit",
+    "scope": "Original field-count and unique-key validation; duplicate and missing field checks verified.",
+    "live": "https://haseeb0033.github.io/daily-tools/#csv",
+    "source": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-21-csv-check"
+  },
+  {
+    "title": "Trip Settlement",
+    "scope": "Exact integer-cent split; synthetic settlement generated two 500-cent payments.",
+    "live": "https://haseeb0033.github.io/daily-tools/#trip",
+    "source": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-21-trip-settle"
+  },
+  {
+    "title": "Caption Shift",
+    "scope": "Fixed-offset SRT correction; +500 ms cue shift verified. Not drift correction.",
+    "live": "https://haseeb0033.github.io/daily-tools/#caption",
+    "source": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-22-caption-shift"
+  },
+  {
+    "title": "Meeting Gaps",
+    "scope": "Actual one-day common free-window calculations; no calendar access.",
+    "live": "https://haseeb0033.github.io/daily-tools/#meeting",
+    "source": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-23-meeting-gap"
+  },
+  {
+    "title": "Recipe Scale",
+    "scope": "Exact fraction scaling; outputs 3¾ cups oats and 1¼ cups milk in example.",
+    "live": "https://haseeb0033.github.io/daily-tools/#recipe",
+    "source": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-24-recipe-scale"
+  },
+  {
+    "title": "Contrast Pick",
+    "scope": "WCAG relative luminance and candidate ranking; 12.72:1 white example verified.",
+    "live": "https://haseeb0033.github.io/daily-tools/#contrast",
+    "source": "https://github.com/haseeb0033/daily-tools/tree/main/2026-12-25-contrast-pick"
   }
 ];
