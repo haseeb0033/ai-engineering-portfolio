@@ -793,11 +793,11 @@ window.PORTFOLIO_PROJECTS = [
         "value": "Academic team"
       }
     ],
-    "limitations": "Educational simulation; no production scheduling or performance guarantee. Team repository; no public web demo verified.",
-    "credit": "Team academic project; see repository for authorship.",
+    "limitations": "Educational simulation; no production scheduling or performance guarantee. The team’s public repository is a placeholder; no prototype source or live demo is publicly verified.",
+    "credit": "Academic team project. Abdul contributed to the Time Tower visualization direction; prototype source is not publicly available.",
     "links": [
       {
-        "label": "Team repository",
+        "label": "Team repository (placeholder)",
         "url": "https://github.com/MuhammadAbdulrehman-bit/Time-Travel-Town"
       }
     ],
