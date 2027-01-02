@@ -307,7 +307,7 @@ window.PORTFOLIO_PROJECTS = [
         "value": "112"
       },
       {
-        "label": "Blank candidates",
+        "label": "True blank pages flagged",
         "value": "32/48"
       },
       {
