@@ -1,5 +1,59 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    "id": "frame-delta",
+    "title": "Frame Delta",
+    "categories": [
+      "cv",
+      "software"
+    ],
+    "tags": [
+      "Computer vision",
+      "Visual QA",
+      "Image registration"
+    ],
+    "summary": "Find missing checkout controls despite small screenshot shifts.",
+    "problem": "Capture jitter buries real edits in visual regression reports.",
+    "approach": "Estimate translation from edges, check ambiguity and outline connected regions of changed pixels.",
+    "results": [
+      {
+        "label": "Synthetic pairs",
+        "value": "80"
+      },
+      {
+        "label": "Exact patch boxes",
+        "value": "40 of 40"
+      },
+      {
+        "label": "Raw false alarms",
+        "value": "30 of 40"
+      },
+      {
+        "label": "Aligned false alarms",
+        "value": "0 of 40"
+      }
+    ],
+    "limitations": "Synthetic testing only. Alignment can hide real shifts. A six-pixel shift exceeds the search window and triggered 47 regions.",
+    "credit": "AI-assisted implementation using OpenAI Codex.",
+    "links": [
+      {
+        "label": "Live CV demo",
+        "url": "https://haseeb0033.github.io/ai-engineering-portfolio/frame-delta/"
+      },
+      {
+        "label": "Source and evaluation",
+        "url": "https://github.com/haseeb0033/frame-delta"
+      }
+    ],
+    "visuals": [
+      {
+        "src": "assets/projects/frame-delta.png",
+        "alt": "Checkout comparison with a red outline around a missing button",
+        "caption": "Actual Chromium screenshot with a synthetic checkout.",
+        "type": "Screenshot"
+      }
+    ]
+  },
+  {
     "id": "clause-shift",
     "title": "Clause Shift",
     "categories": [
