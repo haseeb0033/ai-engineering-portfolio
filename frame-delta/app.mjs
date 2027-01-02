@@ -44,8 +44,8 @@ function run(){
  const ctx=canvases[1].getContext('2d');
  ctx.strokeStyle='#e93445';ctx.lineWidth=Math.max(2,w/190);
  for(const r of boxes)ctx.strokeRect(r.x-2,r.y-2,r.width+4,r.height+4);
- get('aside').textContent=count+' review region(s)   ·   '+pixels.toLocaleString('en-US')+' changed pixels   ·   Applied offset ('+dx+', '+dy+') px';
- get('#note').textContent=(!get('#align').checked?'Raw comparison.':reliable?'Alignment estimate passed edge checks.':'Weak or ambiguous alignment. Showing raw difference.')+' '+excluded+' border pixels outside overlap.';
+ get('aside').textContent=count+' review region(s) in compared area   ·   '+pixels.toLocaleString('en-US')+' changed pixels   ·   '+excluded.toLocaleString('en-US')+' pixels not compared   ·   Applied offset ('+dx+', '+dy+') px';
+ get('#note').textContent=(!get('#align').checked?'Raw comparison.':reliable?'Alignment estimate passed edge checks.':'Weak or ambiguous alignment. Showing raw difference.')+' '+excluded+' border pixels outside overlap.'+(excluded?' Uncheck Align small shifts to inspect the full image in raw comparison.':'');
  get('pre').textContent=JSON.stringify(report,null,2);get('#export').disabled=false;
 }
 async function load(){
